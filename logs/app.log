@@ -1,0 +1,19 @@
+2025-11-06 20:48:17.780 | WARNING  | app.services.ml_model:load_model:15 - Model file not found! Using fallback.
+2025-11-06 20:48:17.785 | WARNING  | app.core.db:get_supabase:18 - Supabase not configured!
+2025-11-06 20:48:17.786 | WARNING  | app.services.supabase_client:save_detection:10 - Supabase not configured, skipping insert.
+2025-11-06 20:51:40.562 | WARNING  | app.services.ml_model:load_model:15 - Model file not found! Using fallback.
+2025-11-06 20:51:40.565 | WARNING  | app.core.db:get_supabase:18 - Supabase not configured!
+2025-11-06 20:51:40.565 | WARNING  | app.services.supabase_client:save_detection:10 - Supabase not configured, skipping insert.
+2025-11-06 21:42:21.567 | WARNING  | app.services.ml_model:load_model:15 - Model file not found! Using fallback.
+2025-11-06 21:42:21.570 | WARNING  | app.core.db:get_supabase:18 - Supabase not configured!
+2025-11-06 21:42:21.571 | WARNING  | app.services.supabase_client:save_detection:10 - Supabase not configured, skipping insert.
+2025-11-06 21:55:24.722 | WARNING  | app.services.ml_model:load_model:15 - Model file not found! Using fallback.
+2025-11-06 21:55:25.157 | INFO     | app.core.db:get_supabase:27 - Supabase client initialized
+2025-11-07 09:41:05.259 | WARNING  | app.services.ml_model:load_model:15 - Model file not found! Using fallback.
+2025-11-07 09:41:05.749 | INFO     | app.core.db:get_supabase:27 - Supabase client initialized
+2025-11-07 09:55:13.718 | WARNING  | app.services.ml_model:load_model:15 - Model file not found! Using fallback.
+2025-11-07 09:55:14.228 | INFO     | app.core.db:get_supabase:27 - Supabase client initialized
+2025-11-07 10:04:01.786 | WARNING  | app.services.ml_model:load_model:15 - Model file not found! Using fallback.
+2025-11-07 10:04:02.223 | INFO     | app.core.db:get_supabase:27 - Supabase client initialized
+2025-11-07 10:06:51.794 | WARNING  | app.services.ml_model:load_model:15 - Model file not found! Using fallback.
+2025-11-07 10:06:52.236 | INFO     | app.core.db:get_supabase:27 - Supabase client initialized
